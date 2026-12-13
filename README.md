@@ -1,7 +1,6 @@
 <div align="center">
 
 # Papermind AI
-
 Research Intelligence Powered by Retrieval-Augmented Generation.
 <br>
 
